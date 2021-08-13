@@ -6,12 +6,12 @@
 * Users cannot access protected routes with being authenticated
 
 #Drinks
-*Users can submit new drinks.
-*Logged in users can edit and delete drinks they created.
+* Users can submit new drinks.
+* Logged in users can edit and delete drinks they created.
 
 #Reviews
-*Logged in users can leave reviews for a drink
-*Logged in users can edit and delete their reviews
+* Logged in users can leave reviews for a drink
+* Logged in users can edit and delete their reviews
 
 #Profile
-*Logged in users can view a profile page containing the drinks and reviews they have created
+* Logged in users can view a profile page containing the drinks and reviews they have created
