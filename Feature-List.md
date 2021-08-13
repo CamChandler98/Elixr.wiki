@@ -15,3 +15,6 @@
 
 # Profile
 * Logged in users can view a profile page containing the drinks and reviews they have created
+
+# Review Feed
+* Users can view a feed of reviews on the home page
